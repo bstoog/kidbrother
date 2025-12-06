@@ -1,0 +1,9 @@
+{
+  "name": "kid-brother-landing",
+  "version": "1.0.0",
+  "description": "Coming soon landing page for KID BROTHER",
+  "scripts": {
+    "dev": "npx serve . -p 3000"
+  }
+}
+
